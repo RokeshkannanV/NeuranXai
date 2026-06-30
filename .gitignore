@@ -1,0 +1,43 @@
+﻿# Backend
+target/
+.mvn/
+*.class
+*.jar
+*.war
+*.ear
+spring.log
+application-local.yml
+application-dev.yml
+
+# Frontend - Completely ignore entire frontend folder
+frontend/
+node_modules/
+dist/
+.env
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Maven
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Logs
+*.log
+logs/
